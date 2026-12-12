@@ -93,6 +93,15 @@ Thread 1 twice in a row, then Thread 2 takes over for `la la`, then Thread 1 pla
 The full logs are in `sample-output/`. They were made with `--mute` so the file holds only the
 log; the real run prints the same lines and also plays the sounds.
 
+## Screenshots
+
+Both screenshots are in the `screenshots/` folder as separate image files.
+
+| File | Shows |
+|---|---|
+| `1_scale_output.png` | `java Main scale`: do, re, mi, fa, sol, la, si, then do-octave from both threads at the same time |
+| `2_twinkle_output.png` | `java Main twinkle`: Twinkle Twinkle Little Star (bonus), ending with "Done." |
+
 ## How I checked it
 
 * Ran the scale and the whole song 300 times each with a very short beat, using a stand-in
