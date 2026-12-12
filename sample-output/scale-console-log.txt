@@ -1,0 +1,15 @@
+Playing the scale
+Thread 1 plays: do, mi, sol, si, do-octave
+Thread 2 plays: re, fa, la, do-octave
+
+  0.00s  Thread 1  plays do
+  0.51s  Thread 2  plays re
+  1.01s  Thread 1  plays mi
+  1.52s  Thread 2  plays fa
+  2.02s  Thread 1  plays sol
+  2.52s  Thread 2  plays la
+  3.02s  Thread 1  plays si
+  3.52s  Thread 2  plays do-octave   <-- both threads, same time
+  3.52s  Thread 1  plays do-octave   <-- both threads, same time
+
+Done.

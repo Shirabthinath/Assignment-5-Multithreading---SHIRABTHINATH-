@@ -1,0 +1,48 @@
+Playing Twinkle Twinkle Little Star
+Thread 1 plays: do, mi, sol, si, do-octave
+Thread 2 plays: re, fa, la, do-octave
+
+  0.00s  Thread 1  plays do
+  0.51s  Thread 1  plays do
+  1.01s  Thread 1  plays sol
+  1.52s  Thread 1  plays sol
+  2.02s  Thread 2  plays la
+  2.52s  Thread 2  plays la
+  3.02s  Thread 1  plays sol
+  4.02s  Thread 2  plays fa
+  4.52s  Thread 2  plays fa
+  5.02s  Thread 1  plays mi
+  5.52s  Thread 1  plays mi
+  6.02s  Thread 2  plays re
+  6.52s  Thread 2  plays re
+  7.02s  Thread 1  plays do
+  8.02s  Thread 1  plays sol
+  8.52s  Thread 1  plays sol
+  9.02s  Thread 2  plays fa
+  9.52s  Thread 2  plays fa
+ 10.02s  Thread 1  plays mi
+ 10.52s  Thread 1  plays mi
+ 11.02s  Thread 2  plays re
+ 12.03s  Thread 1  plays sol
+ 12.53s  Thread 1  plays sol
+ 13.03s  Thread 2  plays fa
+ 13.53s  Thread 2  plays fa
+ 14.03s  Thread 1  plays mi
+ 14.53s  Thread 1  plays mi
+ 15.03s  Thread 2  plays re
+ 16.03s  Thread 1  plays do
+ 16.53s  Thread 1  plays do
+ 17.03s  Thread 1  plays sol
+ 17.53s  Thread 1  plays sol
+ 18.03s  Thread 2  plays la
+ 18.53s  Thread 2  plays la
+ 19.03s  Thread 1  plays sol
+ 20.03s  Thread 2  plays fa
+ 20.54s  Thread 2  plays fa
+ 21.04s  Thread 1  plays mi
+ 21.54s  Thread 1  plays mi
+ 22.04s  Thread 2  plays re
+ 22.54s  Thread 2  plays re
+ 23.04s  Thread 1  plays do
+
+Done.
